@@ -1,4 +1,4 @@
-name: build apk
+name: buildapk
 on: [push, workflow_dispatch]
 jobs:
   build:
